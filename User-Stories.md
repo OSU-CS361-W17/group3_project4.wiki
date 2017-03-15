@@ -26,7 +26,7 @@ Confirmation: (Tests to know when the User Story is completed)
 If the user can make a decision about difficulty and that is recorded in the model I will know I was succesful with this.
 
 Assigned to Lazar  
-Associated with Issue Number  
+Associated with Issue Number 7  
 
 
  
