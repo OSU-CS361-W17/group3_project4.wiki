@@ -1,0 +1,1 @@
+Welcome to the group3_project4 wiki! This sprint hopes to make the game more exciting for the user. We plan to do this by implementing a difficulty level option. There will be an easy level to the game as well as a hard level. 
