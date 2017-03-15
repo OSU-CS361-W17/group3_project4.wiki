@@ -6,24 +6,24 @@ N – Negotiable |
 V – Valuable |
 E – Estimable |
 S – Small |
-T – Testable |
+T – Testable
 
 
 ***
 
 
 Story Number One: Card:(“As a [user], I want [function], so that [value]”)
-As a user I want a game board that is created at the start of play so that I can begin to play the game.
+As a user  I want the ability to choose between a hard difficulty and an easy difficulty  so that I can find the game more interesting.
 
 Conversation: (Details that clarify the user story)
 Questions that needed to be answered:
 
-What format should the game board be in?
-Where should this board be sent once created?
-Should I randomize the placement of the computer's ships?
-What types of ships do I need and what size and shape are those ships?
-Confirmation: (Tests to know when the User Story is completed)
-If the game is opened and there is a game board that can be worked on, this will be complete.
+Where should this decision be made?  
+How will the game prevent the user from changing the difficulty level in the middle of the game?  
+How will this effect the rest of the game?    
 
-Assigned to Sean
-Associated with Issue Number One
+Confirmation: (Tests to know when the User Story is completed)
+If the user can make a decision about difficulty and that is recorded in the model I will know I was succesful with this.
+
+Assigned to Lazar
+Associated with Issue Number 
