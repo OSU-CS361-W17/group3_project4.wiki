@@ -12,7 +12,7 @@ T – Testable
 ***
 
 
-Story Number One: Card:(“As a [user], I want [function], so that [value]”)
+Story Number One: Card:(“As a [user], I want [function], so that [value]”)  
 As a user  I want the ability to choose between a hard difficulty and an easy difficulty  so that I can find the game more interesting.
 
 Conversation: (Details that clarify the user story)
