@@ -22,8 +22,8 @@ Where should this decision be made?
 How will the game prevent the user from changing the difficulty level in the middle of the game?  
 How will this effect the rest of the game?    
 
-Confirmation: (Tests to know when the User Story is completed)
+Confirmation: (Tests to know when the User Story is completed)  
 If the user can make a decision about difficulty and that is recorded in the model I will know I was succesful with this.
 
-Assigned to Lazar
+Assigned to Lazar  
 Associated with Issue Number 
