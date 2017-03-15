@@ -71,7 +71,7 @@ Confirmation: (Tests to know when the User Story is completed)
 If the computer fires in a AI pattern I will know I was successful with this.
 
 Assigned to Sean  
-Associated with Issue Number 
+Associated with Issue Number 6
 
 
  
