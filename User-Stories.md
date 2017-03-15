@@ -1,12 +1,12 @@
 User Stories for Sprint Four of Battleship
 Note: Each story needs to follow INVEST
 
-I – Independent
-N – Negotiable
-V – Valuable
-E – Estimable
-S – Small
-T – Testable
+I – Independent |
+N – Negotiable |
+V – Valuable |
+E – Estimable |
+S – Small |
+T – Testable |
 
 
 ***
