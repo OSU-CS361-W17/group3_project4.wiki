@@ -1,0 +1,1 @@
+This is a draft of the Class UML. I highlighted the part I'm unsure of in red.
