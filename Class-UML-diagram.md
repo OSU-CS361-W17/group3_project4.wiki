@@ -1,1 +1,1 @@
-Here is a link to our [UML Class Diagram](https://drive.google.com/open?id=0B85sIYxVRv7qSzR6M0lfRmVJYWM). 
+Here is a link to our [UML Class Diagram](https://drive.google.com/file/d/0B85sIYxVRv7qM2wxemF4TTN5Tms/view?usp=sharing). 
