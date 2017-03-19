@@ -1,1 +1,1 @@
-This is a draft of the Class UML. I highlighted the part I'm unsure of in red.
+Here is a link to our [UML Class Diagram](https://drive.google.com/open?id=0B85sIYxVRv7qSzR6M0lfRmVJYWM). 
